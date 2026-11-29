@@ -1,7 +1,7 @@
 # Auditoría de seguridad del repositorio
 
-> Generado por el Reporter (inspector `0.1.0`) el 2026-11-28T15:29:33.579174+00:00.
-> Raíz analizada: `/home/runner/work/ICC610-P1/ICC610-P1` · Archivos inspeccionados: 53 · Aspectos: secret-handling, command-injection, sandbox-escape, output-injection.
+> Generado por el Reporter (inspector `0.1.0`) el 2026-11-29T15:30:47.008490+00:00.
+> Raíz analizada: `/home/runner/work/ICC610-P1/ICC610-P1` · Archivos inspeccionados: 53 · Aspectos: secret-handling, command-injection, network-requests, workflow-security.
 > ⚠️ **Reporte determinista (fallback):** el LLM no se utilizó (Define LLM_API_KEY en el entorno (ver .env.example).). El contenido no depende del modelo.
 
 ## Resumen ejecutivo
