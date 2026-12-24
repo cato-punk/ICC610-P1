@@ -1,7 +1,7 @@
 # Auditoría de seguridad del repositorio
 
-> Generado por el Reporter (inspector `0.1.0`) el 2026-12-23T13:44:54.037764+00:00.
-> Raíz analizada: `/home/runner/work/ICC610-P1/ICC610-P1` · Archivos inspeccionados: 53 · Aspectos: secret-handling, command-injection, file-permissions, github-token-scope.
+> Generado por el Reporter (inspector `0.1.0`) el 2026-12-24T13:49:31.998605+00:00.
+> Raíz analizada: `/home/runner/work/ICC610-P1/ICC610-P1` · Archivos inspeccionados: 53 · Aspectos: secret-handling, command-injection, sandbox-escape, output-injection.
 > ⚠️ **Reporte determinista (fallback):** el LLM no se utilizó (Define LLM_API_KEY en el entorno (ver .env.example).). El contenido no depende del modelo.
 
 ## Resumen ejecutivo
